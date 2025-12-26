@@ -8,104 +8,140 @@ const testData = {
     questions: [
       {
         id: 1,
-        question: "What is 15 × 12?",
-        options: ["180", "175", "190", "185"],
-        correct: 0
+        question: "What is the value of sin 90°?",
+        options: ["0", "1", "1/2", "√3/2"],
+        correct: 1
       },
       {
         id: 2,
-        question: "What is the square root of 144?",
-        options: ["10", "11", "12", "13"],
-        correct: 2
+        question: "If 2x + 3 = 11, what is x?",
+        options: ["3", "4", "5", "6"],
+        correct: 1
       },
       {
         id: 3,
-        question: "What is 25% of 200?",
-        options: ["25", "50", "75", "100"],
+        question: "What is the derivative of x²?",
+        options: ["x", "2x", "x²", "2"],
         correct: 1
       },
       {
         id: 4,
-        question: "What is the value of π (pi) approximately?",
-        options: ["2.14", "3.14", "4.14", "5.14"],
+        question: "The area of a circle with radius 7 cm is:",
+        options: ["154 cm²", "144 cm²", "164 cm²", "174 cm²"],
+        correct: 0
+      },
+      {
+        id: 5,
+        question: "What is the quadratic formula?",
+        options: ["x = -b ± √(b²-4ac)/2a", "x = b ± √(b²+4ac)/2a", "x = -b ± √(b²+4ac)/a", "x = b ± √(b²-4ac)/a"],
+        correct: 0
+      }
+    ]
+  },
+  physics: {
+    name: "Physics",
+    icon: "⚛️",
+    questions: [
+      {
+        id: 1,
+        question: "What is the SI unit of force?",
+        options: ["Joule", "Newton", "Watt", "Pascal"],
+        correct: 1
+      },
+      {
+        id: 2,
+        question: "What is the speed of light in vacuum?",
+        options: ["3 × 10⁸ m/s", "3 × 10⁶ m/s", "3 × 10⁷ m/s", "3 × 10⁹ m/s"],
+        correct: 0
+      },
+      {
+        id: 3,
+        question: "Ohm's Law states that V = ?",
+        options: ["I/R", "IR", "I+R", "R/I"],
+        correct: 1
+      },
+      {
+        id: 4,
+        question: "What is the acceleration due to gravity on Earth?",
+        options: ["9.8 m/s²", "10.8 m/s²", "8.8 m/s²", "11.8 m/s²"],
+        correct: 0
+      },
+      {
+        id: 5,
+        question: "Which law states 'Every action has an equal and opposite reaction'?",
+        options: ["First Law", "Second Law", "Third Law", "Law of Gravitation"],
+        correct: 2
+      }
+    ]
+  },
+  chemistry: {
+    name: "Chemistry",
+    icon: "🧪",
+    questions: [
+      {
+        id: 1,
+        question: "What is the atomic number of Carbon?",
+        options: ["4", "6", "8", "12"],
+        correct: 1
+      },
+      {
+        id: 2,
+        question: "What is the pH of a neutral solution?",
+        options: ["0", "7", "14", "1"],
+        correct: 1
+      },
+      {
+        id: 3,
+        question: "What is the chemical formula of sulfuric acid?",
+        options: ["HCl", "HNO₃", "H₂SO₄", "H₃PO₄"],
+        correct: 2
+      },
+      {
+        id: 4,
+        question: "Which gas is released during photosynthesis?",
+        options: ["CO₂", "O₂", "N₂", "H₂"],
         correct: 1
       },
       {
         id: 5,
-        question: "What is 8³ (8 cubed)?",
-        options: ["256", "512", "64", "128"],
-        correct: 1
+        question: "What is Avogadro's number?",
+        options: ["6.022 × 10²³", "6.022 × 10²²", "6.022 × 10²⁴", "6.022 × 10²¹"],
+        correct: 0
       }
     ]
   },
-  science: {
-    name: "Science",
-    icon: "🔬",
+  biology: {
+    name: "Biology",
+    icon: "🧬",
     questions: [
       {
         id: 1,
-        question: "What is the chemical symbol for water?",
-        options: ["H2O", "O2", "CO2", "H2O2"],
-        correct: 0
+        question: "What is the powerhouse of the cell?",
+        options: ["Nucleus", "Ribosome", "Mitochondria", "Golgi Body"],
+        correct: 2
       },
       {
         id: 2,
-        question: "What planet is known as the Red Planet?",
-        options: ["Venus", "Mars", "Jupiter", "Saturn"],
-        correct: 1
+        question: "How many chambers does the human heart have?",
+        options: ["2", "3", "4", "5"],
+        correct: 2
       },
       {
         id: 3,
-        question: "What is the speed of light?",
-        options: ["300,000 km/s", "150,000 km/s", "450,000 km/s", "200,000 km/s"],
-        correct: 0
+        question: "What is the basic unit of heredity?",
+        options: ["Cell", "Gene", "Chromosome", "DNA"],
+        correct: 1
       },
       {
         id: 4,
-        question: "What is the largest organ in the human body?",
-        options: ["Heart", "Brain", "Liver", "Skin"],
+        question: "Which blood group is the universal donor?",
+        options: ["A", "B", "AB", "O"],
         correct: 3
       },
       {
         id: 5,
-        question: "How many bones are in the adult human body?",
-        options: ["186", "206", "226", "246"],
-        correct: 1
-      }
-    ]
-  },
-  history: {
-    name: "History",
-    icon: "📚",
-    questions: [
-      {
-        id: 1,
-        question: "In which year did World War II end?",
-        options: ["1943", "1944", "1945", "1946"],
-        correct: 2
-      },
-      {
-        id: 2,
-        question: "Who was the first President of the United States?",
-        options: ["Thomas Jefferson", "George Washington", "John Adams", "Benjamin Franklin"],
-        correct: 1
-      },
-      {
-        id: 3,
-        question: "Which ancient wonder was located in Egypt?",
-        options: ["Hanging Gardens", "Colossus of Rhodes", "Great Pyramid", "Lighthouse of Alexandria"],
-        correct: 2
-      },
-      {
-        id: 4,
-        question: "When did the French Revolution begin?",
-        options: ["1776", "1789", "1799", "1804"],
-        correct: 1
-      },
-      {
-        id: 5,
-        question: "Who invented the printing press?",
-        options: ["Leonardo da Vinci", "Johannes Gutenberg", "Isaac Newton", "Galileo Galilei"],
+        question: "What is the process by which plants make food?",
+        options: ["Respiration", "Photosynthesis", "Transpiration", "Digestion"],
         correct: 1
       }
     ]
@@ -116,33 +152,285 @@ const testData = {
     questions: [
       {
         id: 1,
-        question: "Which is a synonym of 'happy'?",
-        options: ["Sad", "Joyful", "Angry", "Tired"],
+        question: "Identify the noun in: 'The cat sat on the mat.'",
+        options: ["sat", "cat, mat", "the", "on"],
         correct: 1
       },
       {
         id: 2,
-        question: "What is the plural of 'child'?",
-        options: ["Childs", "Childes", "Children", "Childrens"],
-        correct: 2
+        question: "What is the past tense of 'go'?",
+        options: ["goed", "went", "gone", "going"],
+        correct: 1
       },
       {
         id: 3,
-        question: "Which is the correct spelling?",
-        options: ["Recieve", "Receive", "Receeve", "Receve"],
+        question: "Which is a metaphor?",
+        options: ["He runs like the wind", "Time is money", "The leaves danced", "It was as cold as ice"],
         correct: 1
       },
       {
         id: 4,
-        question: "What part of speech is 'quickly'?",
-        options: ["Noun", "Verb", "Adjective", "Adverb"],
-        correct: 3
+        question: "Who wrote 'The Merchant of Venice'?",
+        options: ["John Milton", "William Wordsworth", "William Shakespeare", "Charles Dickens"],
+        correct: 2
       },
       {
         id: 5,
-        question: "Who wrote 'Romeo and Juliet'?",
-        options: ["Charles Dickens", "William Shakespeare", "Jane Austen", "Mark Twain"],
+        question: "What is an antonym of 'ancient'?",
+        options: ["old", "modern", "historic", "archaic"],
         correct: 1
+      }
+    ]
+  },
+  hindi: {
+    name: "Hindi",
+    icon: "🇮🇳",
+    questions: [
+      {
+        id: 1,
+        question: "'राम' शब्द में कौन सा लिंग है?",
+        options: ["स्त्रीलिंग", "पुल्लिंग", "नपुंसकलिंग", "उभयलिंग"],
+        correct: 1
+      },
+      {
+        id: 2,
+        question: "'मुनिवर' में कौन सी संधि है?",
+        options: ["गुण संधि", "वृद्धि संधि", "यण संधि", "दीर्घ संधि"],
+        correct: 0
+      },
+      {
+        id: 3,
+        question: "'रामायण' के रचयिता कौन हैं?",
+        options: ["तुलसीदास", "कबीर", "वाल्मीकि", "सूरदास"],
+        correct: 2
+      },
+      {
+        id: 4,
+        question: "'हाथी' शब्द का पर्यायवाची क्या है?",
+        options: ["गज", "अश्व", "सिंह", "मृग"],
+        correct: 0
+      },
+      {
+        id: 5,
+        question: "कौन सा शब्द तत्सम है?",
+        options: ["हाथ", "सूर्य", "घर", "पानी"],
+        correct: 1
+      }
+    ]
+  },
+  socialscience: {
+    name: "Social Science",
+    icon: "🌍",
+    questions: [
+      {
+        id: 1,
+        question: "Who was the first Prime Minister of India?",
+        options: ["Mahatma Gandhi", "Jawaharlal Nehru", "Sardar Patel", "B.R. Ambedkar"],
+        correct: 1
+      },
+      {
+        id: 2,
+        question: "When did India gain independence?",
+        options: ["1945", "1946", "1947", "1948"],
+        correct: 2
+      },
+      {
+        id: 3,
+        question: "Which is the longest river in India?",
+        options: ["Yamuna", "Brahmaputra", "Ganga", "Godavari"],
+        correct: 2
+      },
+      {
+        id: 4,
+        question: "What is the capital of Maharashtra?",
+        options: ["Pune", "Nagpur", "Mumbai", "Nashik"],
+        correct: 2
+      },
+      {
+        id: 5,
+        question: "Who wrote the Indian National Anthem?",
+        options: ["Bankim Chandra", "Rabindranath Tagore", "Subhash Bose", "Sarojini Naidu"],
+        correct: 1
+      }
+    ]
+  },
+  history: {
+    name: "History",
+    icon: "📜",
+    questions: [
+      {
+        id: 1,
+        question: "When was the Battle of Plassey fought?",
+        options: ["1757", "1764", "1857", "1947"],
+        correct: 0
+      },
+      {
+        id: 2,
+        question: "Who founded the Mughal Empire in India?",
+        options: ["Akbar", "Babur", "Humayun", "Shah Jahan"],
+        correct: 1
+      },
+      {
+        id: 3,
+        question: "The Quit India Movement was launched in:",
+        options: ["1940", "1942", "1945", "1947"],
+        correct: 1
+      },
+      {
+        id: 4,
+        question: "Who is known as the 'Father of the Nation'?",
+        options: ["Nehru", "Gandhi", "Patel", "Ambedkar"],
+        correct: 1
+      },
+      {
+        id: 5,
+        question: "The ancient university of Nalanda was in:",
+        options: ["Gujarat", "Bihar", "Bengal", "Uttar Pradesh"],
+        correct: 1
+      }
+    ]
+  },
+  geography: {
+    name: "Geography",
+    icon: "🗺️",
+    questions: [
+      {
+        id: 1,
+        question: "Which is the largest continent?",
+        options: ["Africa", "Asia", "Europe", "North America"],
+        correct: 1
+      },
+      {
+        id: 2,
+        question: "What is the highest mountain peak in the world?",
+        options: ["K2", "Kanchenjunga", "Mount Everest", "Makalu"],
+        correct: 2
+      },
+      {
+        id: 3,
+        question: "Which ocean is the largest?",
+        options: ["Atlantic", "Indian", "Pacific", "Arctic"],
+        correct: 2
+      },
+      {
+        id: 4,
+        question: "The Tropic of Cancer passes through how many Indian states?",
+        options: ["6", "7", "8", "9"],
+        correct: 2
+      },
+      {
+        id: 5,
+        question: "What is the imaginary line at 0° latitude called?",
+        options: ["Prime Meridian", "Equator", "Tropic of Cancer", "Arctic Circle"],
+        correct: 1
+      }
+    ]
+  },
+  civics: {
+    name: "Civics",
+    icon: "⚖️",
+    questions: [
+      {
+        id: 1,
+        question: "How many fundamental rights are there in the Indian Constitution?",
+        options: ["5", "6", "7", "8"],
+        correct: 1
+      },
+      {
+        id: 2,
+        question: "Who is the head of the Indian judiciary?",
+        options: ["President", "Prime Minister", "Chief Justice of India", "Law Minister"],
+        correct: 2
+      },
+      {
+        id: 3,
+        question: "The Right to Education is a:",
+        options: ["Fundamental Right", "Directive Principle", "Legal Right", "Natural Right"],
+        correct: 0
+      },
+      {
+        id: 4,
+        question: "At what age can an Indian citizen vote?",
+        options: ["16", "18", "21", "25"],
+        correct: 1
+      },
+      {
+        id: 5,
+        question: "How many schedules are there in the Indian Constitution?",
+        options: ["10", "11", "12", "13"],
+        correct: 2
+      }
+    ]
+  },
+  economics: {
+    name: "Economics",
+    icon: "💰",
+    questions: [
+      {
+        id: 1,
+        question: "What is the currency of India?",
+        options: ["Dollar", "Rupee", "Pound", "Yen"],
+        correct: 1
+      },
+      {
+        id: 2,
+        question: "GDP stands for:",
+        options: ["Gross Domestic Product", "General Domestic Product", "Gross Development Product", "General Development Product"],
+        correct: 0
+      },
+      {
+        id: 3,
+        question: "The Reserve Bank of India was established in:",
+        options: ["1935", "1947", "1950", "1969"],
+        correct: 0
+      },
+      {
+        id: 4,
+        question: "What is inflation?",
+        options: ["Decrease in prices", "Increase in prices", "Stable prices", "Zero prices"],
+        correct: 1
+      },
+      {
+        id: 5,
+        question: "Which sector is known as the primary sector?",
+        options: ["Manufacturing", "Services", "Agriculture", "Technology"],
+        correct: 2
+      }
+    ]
+  },
+  computer: {
+    name: "Computer Science",
+    icon: "💻",
+    questions: [
+      {
+        id: 1,
+        question: "What does CPU stand for?",
+        options: ["Central Processing Unit", "Computer Processing Unit", "Central Program Unit", "Computer Program Unit"],
+        correct: 0
+      },
+      {
+        id: 2,
+        question: "Which is a programming language?",
+        options: ["HTML", "HTTP", "URL", "USB"],
+        correct: 0
+      },
+      {
+        id: 3,
+        question: "What is 1 GB equal to?",
+        options: ["1000 MB", "1024 MB", "1000 KB", "1024 KB"],
+        correct: 1
+      },
+      {
+        id: 4,
+        question: "Who is known as the father of computers?",
+        options: ["Steve Jobs", "Bill Gates", "Charles Babbage", "Alan Turing"],
+        correct: 2
+      },
+      {
+        id: 5,
+        question: "What does RAM stand for?",
+        options: ["Random Access Memory", "Read Access Memory", "Run Access Memory", "Rapid Access Memory"],
+        correct: 0
       }
     ]
   }
@@ -204,26 +492,26 @@ export default function App() {
 
   if (!selectedSubject) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100 p-8">
-        <div className="max-w-6xl mx-auto">
+      <div className="min-h-screen bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50 p-8">
+        <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
-            <h1 className="text-5xl font-bold text-gray-800 mb-4">MCQ Test Platform</h1>
-            <p className="text-xl text-gray-600">Select a subject to start your test</p>
+            <h1 className="text-5xl font-bold text-gray-800 mb-4">CBSE Class 12 Test Portal</h1>
+            <p className="text-xl text-gray-600">Select your subject to begin the test</p>
           </div>
           
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid md:grid-cols-3 lg:grid-cols-4 gap-6">
             {Object.entries(testData).map(([key, subject]) => (
               <button
                 key={key}
                 onClick={() => handleSubjectSelect(key)}
-                className="bg-white rounded-xl shadow-lg hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-300 p-8 group"
+                className="bg-white rounded-xl shadow-lg hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-300 p-6 group"
               >
-                <div className="text-6xl mb-4 group-hover:scale-110 transition-transform">
+                <div className="text-5xl mb-3 group-hover:scale-110 transition-transform">
                   {subject.icon}
                 </div>
-                <h3 className="text-2xl font-bold text-gray-800 mb-2">{subject.name}</h3>
-                <p className="text-gray-600">{subject.questions.length} Questions</p>
-                <div className="mt-4 flex items-center justify-center text-indigo-600 font-semibold">
+                <h3 className="text-xl font-bold text-gray-800 mb-2">{subject.name}</h3>
+                <p className="text-gray-600 text-sm mb-3">{subject.questions.length} Questions</p>
+                <div className="flex items-center justify-center text-indigo-600 font-semibold text-sm">
                   <span>Start Test</span>
                   <span className="ml-2">→</span>
                 </div>
@@ -242,7 +530,7 @@ export default function App() {
     const percentage = Math.round((correct / total) * 100);
     
     return (
-      <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100 p-8">
+      <div className="min-h-screen bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50 p-8">
         <div className="max-w-4xl mx-auto">
           <div className="bg-white rounded-2xl shadow-2xl p-8">
             <div className="text-center mb-8">
@@ -255,10 +543,10 @@ export default function App() {
               <div className="text-6xl font-bold mb-2">{percentage}%</div>
               <div className="text-2xl mb-4">Your Score: {correct} / {total}</div>
               <div className="text-lg opacity-90">
-                {percentage >= 80 ? "Excellent work! 🎉" :
-                 percentage >= 60 ? "Good job! 👍" :
-                 percentage >= 40 ? "Keep practicing! 💪" :
-                 "Don't give up! 📚"}
+                {percentage >= 80 ? "Outstanding Performance! 🎉" :
+                 percentage >= 60 ? "Good Work! Keep it up! 👍" :
+                 percentage >= 40 ? "Keep Practicing! 💪" :
+                 "More revision needed! 📚"}
               </div>
             </div>
 
@@ -298,7 +586,7 @@ export default function App() {
               onClick={() => setSelectedSubject(null)}
               className="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-4 rounded-lg transition-colors text-lg"
             >
-              Back to Subjects
+              Back to Subject Selection
             </button>
           </div>
         </div>
@@ -309,7 +597,7 @@ export default function App() {
   const currentQ = test.questions[currentQuestion];
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100 p-8">
+    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50 p-8">
       <div className="max-w-4xl mx-auto">
         <div className="bg-white rounded-2xl shadow-2xl p-8">
           <div className="flex items-center justify-between mb-6">
